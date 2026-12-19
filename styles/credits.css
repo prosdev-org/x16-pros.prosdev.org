@@ -1,35 +1,42 @@
 .dev-section .developers {
-  display: flex;
-  flex-direction: column;
-  gap: 28px;
-  margin-top: 28px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 36px;
+  margin-top: 12px;
 }
 
 .developer {
   display: flex;
   align-items: flex-start;
-  gap: 20px;
-  background: rgba(255, 255, 255, 0.02);
-  border: 1px solid rgba(255, 255, 255, 0.05);
-  border-radius: 14px;
-  padding: 20px;
+  gap: 12px;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 12px 0;
 }
 
-.developer:hover {
-  border-color: rgba(255, 255, 255, 0.1);
+.developer.lead-dev {
+  grid-column: 1 / -1;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 0;
+  margin-bottom: 4px;
+  border-bottom: 1px solid var(--border);
 }
 
 .developer .avatar {
-  width: 80px;
-  height: 80px;
-  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
   object-fit: cover;
   flex-shrink: 0;
+  border: 1px solid var(--border);
+  background: var(--bg-deep);
 }
 
 .lead-dev .avatar {
-  width: 100px;
-  height: 100px;
+  width: 52px;
+  height: 52px;
 }
 
 .dev-info {
@@ -39,9 +46,15 @@
 
 .dev-name {
   margin: 0;
+  font-family: var(--font-sys);
   font-size: 18px;
-  font-weight: 700;
-  color: #f8fafc;
+  font-weight: 400;
+  line-height: 1.25;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
 }
 
 .lead-dev .dev-name {
@@ -50,77 +63,59 @@
 }
 
 .dev-desc {
-  margin: 8px 0 0;
+  margin: 3px 0 0;
   color: var(--muted);
-  font-size: 15px;
-  line-height: 1.6;
+  font-size: 14.5px;
+  line-height: 1.5;
 }
 
 .lead-dev .dev-desc {
-  margin: 8px 0 0;
-  color: var(--muted);
+  margin: 4px 0 0;
+  color: var(--text-secondary);
   font-size: 15px;
-  line-height: 1.6;
-}
-
-/* Sponsor cards */
-.sponsor-card {
-  background: rgba(255, 215, 0, 0.04);
-  border: 1px solid rgba(255, 215, 0, 0.15);
-  border-radius: 12px;
-  padding: 14px;
-  text-align: center;
-  font-weight: 600;
-  color: #ffca28;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 18px;
-}
-
-.sponsor-card:hover {
-  border-color: rgba(255, 215, 0, 0.3);
+  line-height: 1.5;
+  max-width: 78ch;
 }
 
 .sponsor-tag {
-  display: inline-block;
-  font-size: 0.65rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  background: var(--accent-2);
-  color: #fff;
-  padding: 2px 6px;
-  border-radius: 4px;
-  margin-left: 8px;
-  vertical-align: middle;
-  letter-spacing: 0.05em;
-  pointer-events: none;
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-sys);
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--muted);
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xs);
+  padding: 0 6px;
+  line-height: 1.3;
 }
 
 .sponsors {
-  margin-top: 36px;
-  padding-top: 28px;
-  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  margin-top: 28px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
 }
 
 .sponsors h3 {
-  margin: 0 0 6px;
-  font-size: 19px;
-  font-weight: 650;
-  color: #f1f6fa;
+  margin: 0 0 4px;
+  font-family: var(--font-sys);
+  font-size: 24px;
+  font-weight: 400;
+  color: var(--text);
 }
 
 .sponsors > p {
-  margin: 0 0 18px;
-  color: var(--muted);
-  font-size: 14px;
+  margin: 0 0 12px;
+  color: var(--text-secondary);
+  font-size: 15px;
 }
 
 .sponsor-list {
   list-style: none;
   margin: 0;
   padding: 0;
-  column-width: 300px;
+  column-width: 280px;
   column-gap: 32px;
 }
 
@@ -129,29 +124,31 @@
   -webkit-column-break-inside: avoid;
   display: flex;
   align-items: baseline;
-  gap: 10px;
-  padding: 9px 0;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  justify-content: space-between;
+  gap: 12px;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--border-subtle);
 }
 
 .sponsor-list .who {
-  color: #dbe6ee;
-  font-size: 14.5px;
+  font-family: var(--font-sys);
+  color: var(--text);
+  font-size: 17px;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .sponsor-list .amt {
   margin-left: auto;
-  font-family: var(--font-mono);
-  font-size: 13px;
+  font-family: var(--font-sys);
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
   color: var(--muted);
   white-space: nowrap;
+  flex-shrink: 0;
 }
 
-.sponsor-list li:first-child .who {
-  color: var(--accent);
-  font-weight: 650;
-}
-
+.sponsor-list li:first-child .who,
 .sponsor-list li:first-child .amt {
   color: var(--accent);
 }

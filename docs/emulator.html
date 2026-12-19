@@ -5,10 +5,6 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <link rel="icon" href="../favicon.ico" type="image/x-icon" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-
   <link href="../styles/base.css" rel="stylesheet" />
   <link href="../styles/layout.css" rel="stylesheet" />
   <link href="../styles/components.css" rel="stylesheet" />
@@ -30,32 +26,27 @@
 <body>
 
 <button id="scrollTopBtn" aria-label="Scroll to top">
-  <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 717 614">
-    <path fill="currentColor" d="M360 337L115 582L0 464l354-355l363 363l-112 112z"/>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="m18 15-6-6-6 6"/>
   </svg>
 </button>
-
-<div class="sky-container">
-  <span class="star"></span><span class="star"></span><span class="star"></span>
-  <span class="star"></span><span class="star"></span>
-</div>
 
 <div class="container">
 
   <header>
     <a class="brand" href="../index.html">
-      <div class="logo"><img src="../logo.png" alt="x16-PRos Logo"></div>
+      <div class="logo"><img src="../logo.svg" alt="x16-PRos Logo"></div>
       <div>
         <h1>x16-PRos</h1>
-        <div style="font-size:12px;color:var(--muted)">Minimalistic 16-bit OS</div>
+        <div class="brand-sub">Minimalistic 16-bit OS</div>
       </div>
     </a>
     <nav class="nav">
-        <a class="btn" href="../index.html">About project</a>
-        <a class="btn" href="../software.html">Software</a>
-        <a class="btn active" href="../docs/index.html">Docs</a>
-        <a class="btn" href="../news.html">News</a>
-        <a class="btn support" href="https://dalink.to/PRoXdev" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> Support project</a>
+        <a class="btn" href="../index.html"><svg class="nav-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>About project</span></a>
+        <a class="btn" href="../software.html"><svg class="nav-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg><span>Software</span></a>
+        <a class="btn active" href="../docs/index.html"><svg class="nav-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg><span>Docs</span></a>
+        <a class="btn" href="../news.html"><svg class="nav-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>News</span></a>
+        <a class="btn support" href="https://dalink.to/PRoXdev" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg><span>Support project</span></a>
     </nav>
   </header>
 
@@ -92,13 +83,16 @@ sudo dnf install qemu-system-x86     # Fedora</code></pre>
   -audiodev pa,id=snd0 \
   -machine pcspk-audiodev=snd0 \
   -device adlib,audiodev=snd0 \
+  -device sb16,audiodev=snd0 \
   -fda x16-PRos.img</code></pre>
         <p>Use <code>-audiodev alsa,id=snd0</code> if you are not running PulseAudio or PipeWire.</p>
-        <h3>With a hard disk</h3>
-        <p>To try the installer, or to run the bundled copy of DOOM, attach a hard disk image as well:</p>
-        <pre><code class="language-bash">qemu-system-x86_64 -fda x16-PRos.img -hda HDD.img</code></pre>
-        <p>Building the project from source produces both images and a <code>run-linux.sh</code> that
-        wires all of this up for you.</p>
+        <h3>With a hard disk and XMS</h3>
+        <p>To try the installer (FAT12 or FAT16), or to run the bundled shareware copy of DOOM on the
+        64 MiB FAT16 hard disk image, attach <code>HDD.img</code> and give QEMU enough RAM for the
+        XMS 3.0 driver:</p>
+        <pre><code class="language-bash">qemu-system-x86_64 -m 32 -fda x16-PRos.img -hda HDD.img</code></pre>
+        <p>Building the project from source produces all disk images and a <code>run-linux.sh</code>
+        that wires this up for you.</p>
       </section>
 
       <section id="dosbox">
@@ -107,7 +101,8 @@ sudo dnf install qemu-system-x86     # Fedora</code></pre>
         assume a machine of a certain speed, and under QEMU they run far too fast to be playable.</p>
         <pre><code class="language-bash">dosbox -c "boot x16-PRos.img"</code></pre>
         <p>Adjust the speed with <kbd>Ctrl</kbd>+<kbd>F11</kbd> and <kbd>Ctrl</kbd>+<kbd>F12</kbd>
-        while the system is running.</p>
+        while the system is running. The repository also includes <code>run-linux-dosbox.sh</code>,
+        which mounts the floppies and <code>HDD.img</code> automatically.</p>
       </section>
 
       <section id="vbox">

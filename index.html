@@ -5,10 +5,6 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <link rel="icon" href="favicon.ico" type="image/x-icon" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-
   <link href="styles/base.css" rel="stylesheet" />
   <link href="styles/layout.css" rel="stylesheet" />
   <link href="styles/components.css" rel="stylesheet" />
@@ -24,37 +20,32 @@
   <link href="styles/responsive.css" rel="stylesheet" />
 
   <title>x16-PRos: a 16-bit operating system written in NASM</title>
-  <meta name="description" content="x16-PRos is a minimalist 16-bit OS written in pure x86 assembly. It has a terminal, GUI, cooperative multitasking, its own assembler and a MS-DOS compatibility layer that runs real MS-DOS software.." />
+  <meta name="description" content="x16-PRos is a minimalist 16-bit OS written in pure x86 assembly. It has a terminal, GUI, cooperative multitasking, its own assembler and a MS-DOS compatibility layer that runs real MS-DOS software." />
 </head>
 <body>
 
 <button id="scrollTopBtn" aria-label="Scroll to top">
-  <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 717 614">
-    <path fill="currentColor" d="M360 337L115 582L0 464l354-355l363 363l-112 112z"/>
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="m18 15-6-6-6 6"/>
   </svg>
 </button>
-
-<div class="sky-container">
-  <span class="star"></span><span class="star"></span><span class="star"></span>
-  <span class="star"></span><span class="star"></span>
-</div>
 
 <div class="container">
 
   <header>
     <a class="brand" href="index.html">
-      <div class="logo"><img src="logo.png" alt="x16-PRos Logo"></div>
+      <div class="logo"><img src="logo.svg" alt="x16-PRos Logo"></div>
       <div>
         <h1>x16-PRos</h1>
-        <div style="font-size:12px;color:var(--muted)">Minimalistic 16-bit OS</div>
+        <div class="brand-sub">Minimalistic 16-bit OS</div>
       </div>
     </a>
     <nav class="nav">
-        <a class="btn active" href="index.html">About project</a>
-        <a class="btn" href="software.html">Software</a>
-        <a class="btn" href="docs/index.html">Docs</a>
-        <a class="btn" href="news.html">News</a>
-        <a class="btn support" href="https://dalink.to/PRoXdev" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> Support project</a>
+        <a class="btn active" href="index.html"><svg class="nav-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>About project</span></a>
+        <a class="btn" href="software.html"><svg class="nav-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg><span>Software</span></a>
+        <a class="btn" href="docs/index.html"><svg class="nav-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg><span>Docs</span></a>
+        <a class="btn" href="news.html"><svg class="nav-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg><span>News</span></a>
+        <a class="btn support" href="https://dalink.to/PRoXdev" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg><span>Support project</span></a>
     </nav>
   </header>
 
@@ -63,42 +54,42 @@
     <!-- Hero -->
     <section class="hero">
       <div class="panel reveal">
-        <h2 class="headline">x16-PRos: <span class="headline-accent">fast and lightweight</span></h2>
+       <!-- <h2 class="headline">x16-PRos: <span class="headline-accent">fast and lightweight</span></h2> -->
         <p class="lead">A hand-written operating system that fits on a single floppy. It has a terminal, GUI, cooperative multitasking, its own
         assembler and a MS-DOS compatibility layer that runs real MS-DOS software.</p>
 
         <div class="features">
           <div class="feature">
             <h3>Small</h3>
-            <p>The kernel is < 64kib. The whole system with 40+ programs fits on a 1.44 MB floppy.</p>
+            <p>The kernel is < 64 KiB. The whole system with 45+ programs fits on a 1.44 MB floppy, or installs to disks up to 2 GB.</p>
           </div>
           <div class="feature">
             <h3>Three interfaces</h3>
-            <p>Command line, TUI programs and a windowed GUI with draggable, resizable windows.</p>
+            <p>Command line, TUI programs and a windowed GUI with a taskbar, image wallpapers, and draggable, resizable windows.</p>
           </div>
           <div class="feature">
             <h3>Runs MS-DOS software</h3>
-            <p>Windows 3.11, Windows 2.03, DOOM and Turbo C run natively through the compatibility layer.</p>
+            <p>Windows 3.11, QUAKE, DOOM, GTA and Turbo C run natively through the compatibility layer.</p>
           </div>
         </div>
 
-        <div style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap">
+        <div class="hero-actions">
           <a class="btn primary" href="#download" aria-label="Download x16-PRos Image">
-            <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 304 384">
-              <path fill="#000000" d="M299 128L149 277L0 128h85V0h128v128h86zM0 320h299v43H0v-43z"/>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" x2="12" y1="15" y2="3"/>
             </svg> Download Image
           </a>
           <a class="btn" href="https://github.com/PRoX2011/x16-PRos/" target="_blank" rel="noopener" aria-label="View Source on GitHub">
-            <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 432 416">
-              <path fill="currentColor" d="M213.5 0q88.5 0 151 62.5T427 213q0 70-41 125.5T281 416q-14 2-14-11v-58q0-27-15-40q44-5 70.5-27t26.5-77q0-34-22-58q11-26-2-57q-18-5-58 22q-26-7-54-7t-53 7q-18-12-32.5-17.5T107 88h-6q-12 31-2 57q-22 24-22 58q0 55 27 77t70 27q-11 10-13 29q-42 18-62-18q-12-20-33-22q-2 0-4.5.5t-5 3.5t8.5 9q14 7 23 31q1 2 2 4.5t6.5 9.5t13 10.5T130 371t30-2v36q0 13-14 11q-64-22-105-77.5T0 213q0-88 62.5-150.5T213.5 0z"/>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/>
+              <path d="M9 18c-4.51 2-5-2-7-2"/>
             </svg> Source on GitHub
           </a>
-          <a class="btn" href="docs/index.html" aria-label="Read Documentation">
-            <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 24 24">
-              <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
-                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
-                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
-              </g>
+          <a class="btn ghost" href="docs/index.html" aria-label="Read Documentation">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
             </svg> Documentation
           </a>
         </div>
@@ -119,14 +110,19 @@
     <!-- Gallery -->
     <section class="hero2 gallery-section">
       <div class="panel reveal">
-        <div class="gallery-container">
-          <button class="gallery-nav prev" aria-label="Previous screenshot">&lsaquo;</button>
+        <div class="gallery-layout">
           <div class="gallery-image-wrapper">
-            <img id="galleryImage" src="images/screenshots/terminal.png" alt="PRos Terminal">
+            <img id="galleryImage" src="images/screenshots/gui.png" alt="Graphical interface">
           </div>
-          <button class="gallery-nav next" aria-label="Next screenshot">&rsaquo;</button>
+          <div class="gallery-side">
+            <div class="gallery-thumbnails" id="galleryThumbnails" aria-label="Screenshots"></div>
+            <div class="gallery-controls">
+              <button class="gallery-nav prev" aria-label="Previous screenshot">&lsaquo;</button>
+              <div class="gallery-dots" id="galleryDots" role="tablist" aria-label="Screenshots"></div>
+              <button class="gallery-nav next" aria-label="Next screenshot">&rsaquo;</button>
+            </div>
+          </div>
         </div>
-        <div class="gallery-dots" id="galleryDots" role="tablist" aria-label="Screenshots"></div>
       </div>
     </section>
 
@@ -134,16 +130,39 @@
     <section class="hero2" id="msdos">
       <div class="panel reveal">
         <div class="section-head">
-          <h2>MS-DOS сompatibility</h2>
-          <p>x16-PRos emulates the MS-DOS system call on top of it`s kernel, enabling the native execution of .COM and .EXE (MZ) programs. Compatibility is not yet complete, but it is being actively improved. At the moment, a large number of programs are already running.</p>
-          <p></p>
+          <h2>MS-DOS compatibility</h2>
+          <p>x16-PRos emulates MS-DOS system calls on top of its kernel, enabling native execution of .COM and .EXE (MZ) programs &mdash; with an XMS driver and configurable MS-DOS version. Compatibility is not yet complete, but it is being actively improved and a wide range of classic software and games already runs.</p>
         </div>
 
         <div class="compat-grid">
           <figure class="compat-item">
+            <img src="images/compat/WIN95.png" alt="Windows 95 Setup running on x16-PRos" loading="lazy">
+            <figcaption class="body">
+              <h4>Windows 95 Setup</h4>
+            </figcaption>
+          </figure>
+          <figure class="compat-item">
             <img src="images/compat/WIN311.png" alt="Windows 3.11 running on x16-PRos" loading="lazy">
             <figcaption class="body">
               <h4>Windows 3.11</h4>
+            </figcaption>
+          </figure>
+          <figure class="compat-item">
+            <img src="images/compat/QUAKE.png" alt="QUAKE running on x16-PRos" loading="lazy">
+            <figcaption class="body">
+              <h4>QUAKE</h4>
+            </figcaption>
+          </figure>
+          <figure class="compat-item">
+            <img src="images/compat/DOOM.png" alt="DOOM running on x16-PRos" loading="lazy">
+            <figcaption class="body">
+              <h4>DOOM</h4>
+            </figcaption>
+          </figure>
+          <figure class="compat-item">
+            <img src="images/compat/GTA.png" alt="GTA running on x16-PRos" loading="lazy">
+            <figcaption class="body">
+              <h4>GTA</h4>
             </figcaption>
           </figure>
           <figure class="compat-item">
@@ -153,21 +172,15 @@
             </figcaption>
           </figure>
           <figure class="compat-item">
-            <img src="images/compat/WIN101.png" alt="Windows 1.01 running on x16-PRos" loading="lazy">
-            <figcaption class="body">
-              <h4>Windows 1.01</h4>
-            </figcaption>
-          </figure>
-          <figure class="compat-item">
             <img src="images/compat/WIN203.png" alt="Windows 2.03 running on x16-PRos" loading="lazy">
             <figcaption class="body">
               <h4>Windows 2.03</h4>
             </figcaption>
           </figure>
           <figure class="compat-item">
-            <img src="images/compat/DOOM.png" alt="DOOM running on x16-PRos" loading="lazy">
+            <img src="images/compat/WIN101.png" alt="Windows 1.01 running on x16-PRos" loading="lazy">
             <figcaption class="body">
-              <h4>DOOM</h4>
+              <h4>Windows 1.01</h4>
             </figcaption>
           </figure>
           <figure class="compat-item">
@@ -187,16 +200,16 @@
           <div>
             <div class="section-head">
               <span class="eyebrow"></span>
-              <h2>40+ built-it programs</h2>
+              <h2>45+ built-in programs</h2>
               <p>Standard software package includes editors, file utilities, a native assembler, hex editor, media players, games and windowed GUI applications.</p>
             </div>
             <a class="btn primary" href="software.html">Browse the software package</a>
           </div>
           <div class="shots">
-            <img src="images/screenshots/programs/GUI/EYES.png" alt="PRASM" loading="lazy">
-            <img src="images/screenshots/programs/FETCH.png" alt="ED" loading="lazy">
-            <img src="images/screenshots/programs/LAUNCH.png" alt="PAINT" loading="lazy">
-            <img src="images/screenshots/programs/TREE.png" alt="CALC.PLE" loading="lazy">
+            <img src="images/screenshots/programs/GUI/EYES.png" alt="EYES.PLE" loading="lazy">
+            <img src="images/screenshots/programs/FETCH.png" alt="FETCH.BIN" loading="lazy">
+            <img src="images/screenshots/programs/LAUNCH.png" alt="LAUNCH.BIN" loading="lazy">
+            <img src="images/screenshots/programs/TREE.png" alt="TREE.BIN" loading="lazy">
           </div>
         </div>
       </div>
@@ -224,12 +237,12 @@
             <h4 class="req-title recommended">Recommended</h4>
             <ul class="req-list">
               <li><strong>CPU:</strong> Intel 80486 or better</li>
-              <li><strong>RAM:</strong> 640 KB conventional</li>
+              <li><strong>RAM:</strong> 640 KB conventional (16 MB+ with XMS)</li>
               <li><strong>Video:</strong> VGA</li>
               <li><strong>Storage:</strong> hard disk (5 MB or more)</li>
               <li><strong>Input:</strong> keyboard and PS/2 mouse</li>
               <li><strong>Firmware:</strong> BIOS, or UEFI with CSM</li>
-              <li><strong>Sound:</strong> PC speaker</li>
+              <li><strong>Sound:</strong> PC speaker, AdLib or Sound Blaster</li>
             </ul>
           </div>
         </div>
@@ -245,14 +258,17 @@
         </div>
         <div class="run-options">
           <a class="btn run-btn real" href="docs/real-hardware.html">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <rect width="14" height="8" x="5" y="2" rx="2"/><rect width="20" height="8" x="2" y="14" rx="2"/>
-              <path d="M6 18h2"/><path d="M12 18h6"/>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="16" height="16" x="4" y="4" rx="2"/>
+              <rect width="6" height="6" x="9" y="9" rx="1"/>
+              <path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/>
             </svg> Real hardware
           </a>
           <a class="btn run-btn emu" href="docs/emulator.html">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="14" x="2" y="3" rx="2"/>
+              <line x1="8" x2="16" y1="21" y2="21"/>
+              <line x1="12" x2="12" y1="17" y2="21"/>
             </svg> Emulator
           </a>
         </div>
@@ -368,17 +384,22 @@
           <li><span class="who">Eduard</span><span class="amt">700 RUB (10 USD)</span></li>
           <li><span class="who">Leonid</span><span class="amt">500 RUB</span></li>
           <li><span class="who">Vasily Novosad</span><span class="amt">500 RUB</span></li>
+          <li><span class="who">CleFer</span><span class="amt">500 RUB</span></li>
+          <li><span class="who">MSTendo64</span><span class="amt">500 RUB</span></li>
           <li><span class="who">tanushqn</span><span class="amt">400 RUB</span></li>
+          <li><span class="who">theBIT5</span><span class="amt">400 RUB</span></li>
           <li><span class="who">QQQ</span><span class="amt">300 RUB</span></li>
+          <li><span class="who">debagr</span><span class="amt">300 RUB</span></li>
           <li><span class="who">tomoko</span><span class="amt">248 RUB</span></li>
           <li><span class="who">Dexoron</span><span class="amt">163.95 RUB (861 KZT)</span></li>
           <li><span class="who">relya</span><span class="amt">150 RUB</span></li>
           <li><span class="who">Tabako</span><span class="amt">150 RUB</span></li>
           <li><span class="who">sdkam</span><span class="amt">100 RUB</span></li>
+          <li><span class="who">KlasterK</span><span class="amt">80 RUB</span></li>
           <li><span class="who">Nortyashka</span><span class="amt">70 RUB</span></li>
           <li><span class="who">Бочка</span><span class="amt">60 RUB</span></li>
-          <li><span class="who">KlasterK</span><span class="amt">50 RUB</span></li>
           <li><span class="who">ayano4ka1338</span><span class="amt">50 RUB</span></li>
+          <li><span class="who">pushnyasha</span><span class="amt">48 RUB</span></li>
           </ul>
         </div>
       </div>
@@ -401,10 +422,10 @@
         <line class="fd-rule" x1="18" y1="52" x2="46" y2="52"/>
       </svg>
 
-      <h3 id="dlTitle">x16-PRos v1.1 (latest)</h3>
+      <h3 id="dlTitle">x16-PRos v1.2 (latest)</h3>
     </div>
 
-    <a class="dl-btn" href="disk_images/x16-PRos v1.1.img" download>Download</a>
+    <a class="dl-btn" href="disk_images/x16-PRos v1.2.img" download>Download</a>
 
     <p class="dl-hint">Write it raw to a USB stick or a floppy, or hand it straight to an emulator.
     <a href="docs/real-hardware.html">How to do that</a>.</p>
@@ -412,6 +433,7 @@
     <details class="older-versions">
       <summary><span>Older versions</span></summary>
       <div class="older-versions-grid">
+        <a href="disk_images/x16-PRos v1.1.img" download>v1.1</a>
         <a href="disk_images/x16-PRos v1.0.img" download>v1.0</a>
         <a href="disk_images/x16-PRos v0.9.img" download>v0.9</a>
         <a href="disk_images/x16-PRos v0.8.img" download>v0.8</a>

@@ -44,7 +44,7 @@ function initTypingAnimations() {
 
   startTypingLoop(
     document.getElementById("emuTyped"),
-    ["QEMU", "Bosh", "VMware", "VirtualBox"],
+    ["QEMU", "DOSBox", "Bochs", "VMware", "VirtualBox"],
     100,
     40,
     1200

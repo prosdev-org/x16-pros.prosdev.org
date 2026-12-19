@@ -1,11 +1,11 @@
 window.galleryData = [
   {
-    src: "images/screenshots/terminal.png",
-    title: "PRos Terminal",
-  },
-  {
     src: "images/screenshots/gui.png",
     title: "Graphical interface",
+  },
+  {
+    src: "images/screenshots/terminal.png",
+    title: "PRos Terminal",
   },
   {
     src: "images/screenshots/programs/SETUP.png",
